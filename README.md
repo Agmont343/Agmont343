@@ -82,7 +82,7 @@ Project focused on REST API testing and test case design.
 ### 🐶 Dog of the Day — for daily inspiration
 
 <!-- DOG_OF_DAY_START -->
-![Dog of the Day](https://images.dog.ceo/breeds/rajapalayam-indian/rajapalayam-dog.jpg)
+![Dog of the Day](https://images.dog.ceo/breeds/sharpei/noel.jpg)
 _Last updated: 12 Dec 2026_
 <!-- DOG_OF_DAY_END -->
 
