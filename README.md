@@ -82,8 +82,8 @@ Project focused on REST API testing and test case design.
 ### 🐶 Dog of the Day — for daily inspiration
 
 <!-- DOG_OF_DAY_START -->
-![Dog of the Day](https://images.dog.ceo/breeds/clumber/n02101556_3878.jpg)
-_Last updated: 21 Dec 2026_
+![Dog of the Day](https://images.dog.ceo/breeds/sheepdog-shetland/n02105855_15828.jpg)
+_Last updated: 22 Dec 2026_
 <!-- DOG_OF_DAY_END -->
 
 > "Good code is like a faithful dog: reliable and never bites." 🐕
